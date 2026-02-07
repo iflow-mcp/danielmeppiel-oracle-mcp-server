@@ -1,14 +1,17 @@
 [project]
-name = "oracle-mcp-server"
+name = "iflow-mcp_danielmeppiel-oracle-mcp-server"
 version = "0.1.5"
 description = "MCP server for Oracle database schema context retrieval"
-requires-python = ">=3.12"
+requires-python = ">=3.11"
 dependencies = [
     "mcp>=1.2.1",
     "oracledb>=2.0.0",
     "python-dotenv>=1.0.0",
     "sqlparse>=0.4.4",
 ]
+
+[project.scripts]
+oracle-mcp-server = "main:main"
 
 [project.optional-dependencies]
 dev = [
